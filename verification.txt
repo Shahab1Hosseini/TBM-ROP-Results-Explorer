@@ -1,0 +1,11 @@
+Train CatBoost  r²=0.8605  NSE=0.8349  RMSE=0.1466  MAE=0.1257  VAF=83.77%
+Train LightGBM  r²=0.9074  NSE=0.8918  RMSE=0.1187  MAE=0.1016  VAF=89.25%
+Train XGBoost   r²=0.9320  NSE=0.9262  RMSE=0.0980  MAE=0.0871  VAF=92.80%
+Train AdaBoost  r²=0.8411  NSE=0.8212  RMSE=0.1526  MAE=0.1320  VAF=82.13%
+Train NGBoost   r²=0.9660  NSE=0.9614  RMSE=0.0709  MAE=0.0615  VAF=96.29%
+Test  CatBoost  r²=0.8319  NSE=0.8213  RMSE=0.1469  MAE=0.1260  VAF=82.39%
+Test  LightGBM  r²=0.8771  NSE=0.8766  RMSE=0.1221  MAE=0.1045  VAF=87.71%
+Test  XGBoost   r²=0.9044  NSE=0.8968  RMSE=0.1117  MAE=0.0991  VAF=90.24%
+Test  AdaBoost  r²=0.8084  NSE=0.7384  RMSE=0.1778  MAE=0.1557  VAF=74.10%
+Test  NGBoost   r²=0.9532  NSE=0.9526  RMSE=0.0757  MAE=0.0652  VAF=95.30%
+PASS: 151 records, 755 unmodified archived predictions, 50 metric values, sample 2 example, and self-contained GUI data.

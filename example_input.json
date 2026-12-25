@@ -1,0 +1,14 @@
+{
+  "sample": 2,
+  "split": "Test",
+  "inputs": {
+    "UCS": 199.3103,
+    "BTS": 9.331,
+    "BI": 55.1622,
+    "DPW": 1.6,
+    "Alpha": 21
+  },
+  "model": "NGBoost",
+  "expected_archived_rop_m_per_h": 1.9992804763441778,
+  "measured_rop_m_per_h": 2.1153
+}

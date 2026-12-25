@@ -1,0 +1,4 @@
+# GUI: no Python dependencies; browser only.
+# verify_archive.py: Python 3.10+ standard library only.
+# Optional original-workbook extractor: openpyxl
+openpyxl==3.1.5

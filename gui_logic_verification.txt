@@ -1,0 +1,1 @@
+PASS: GUI logic verified for 755 stored predictions and 151 exact lookups; model and split switching, data dialog and filtering, reset, precision settings, CSV export and invalid-input rejection. Browser layout not tested by this script.

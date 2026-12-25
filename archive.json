@@ -1,0 +1,2990 @@
+{
+  "scope": "Archived predictions only; no model fitting or inference for new inputs.",
+  "models": [
+    "CatBoost",
+    "LightGBM",
+    "XGBoost",
+    "AdaBoost",
+    "NGBoost"
+  ],
+  "features": [
+    "UCS",
+    "BTS",
+    "BI",
+    "DPW",
+    "Alpha"
+  ],
+  "ranges": {
+    "UCS": [
+      118.2759,
+      199.6552
+    ],
+    "BTS": [
+      6.7241,
+      11.4345
+    ],
+    "BI": [
+      24.8668,
+      57.9641
+    ],
+    "DPW": [
+      0.05,
+      2
+    ],
+    "Alpha": [
+      2,
+      89
+    ]
+  },
+  "records": [
+    {
+      "sample": 1,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 199.6552,
+        "BTS": 9.2759,
+        "BI": 55.1622,
+        "DPW": 0.8,
+        "Alpha": 25
+      },
+      "observed": 2.1915,
+      "predictions": {
+        "CatBoost": 2.319909716833997,
+        "LightGBM": 2.2909284163007326,
+        "XGBoost": 2.1640409468058497,
+        "AdaBoost": 2.1662379141243453,
+        "NGBoost": 2.2798905996000265
+      }
+    },
+    {
+      "sample": 2,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 199.3103,
+        "BTS": 9.331,
+        "BI": 55.1622,
+        "DPW": 1.6,
+        "Alpha": 21
+      },
+      "observed": 2.1153,
+      "predictions": {
+        "CatBoost": 2.252322315955318,
+        "LightGBM": 2.1110958812,
+        "XGBoost": 2.1510056123809633,
+        "AdaBoost": 2.037283326513596,
+        "NGBoost": 1.9992804763441778
+      }
+    },
+    {
+      "sample": 3,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 198.9655,
+        "BTS": 9.1034,
+        "BI": 55.1622,
+        "DPW": 2,
+        "Alpha": 20
+      },
+      "observed": 1.8837,
+      "predictions": {
+        "CatBoost": 1.8038507571007847,
+        "LightGBM": 1.7783712134838177,
+        "XGBoost": 1.9312092657477244,
+        "AdaBoost": 1.8431469825225086,
+        "NGBoost": 1.8304392428032232
+      }
+    },
+    {
+      "sample": 4,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 189.6552,
+        "BTS": 8.9655,
+        "BI": 56.0378,
+        "DPW": 0.2,
+        "Alpha": 42
+      },
+      "observed": 2.8103,
+      "predictions": {
+        "CatBoost": 2.9294874988007584,
+        "LightGBM": 2.8204281861834115,
+        "XGBoost": 2.8794200706415936,
+        "AdaBoost": 2.806344898726132,
+        "NGBoost": 2.7909854898730586
+      }
+    },
+    {
+      "sample": 5,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 188.9655,
+        "BTS": 9.0345,
+        "BI": 56.0378,
+        "DPW": 2,
+        "Alpha": 40
+      },
+      "observed": 2.2007,
+      "predictions": {
+        "CatBoost": 2.3536781133181863,
+        "LightGBM": 2.3472910132539972,
+        "XGBoost": 2.2817969170317625,
+        "AdaBoost": 2.3168699060532094,
+        "NGBoost": 2.0959555756756307
+      }
+    },
+    {
+      "sample": 6,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 168.2759,
+        "BTS": 9.7931,
+        "BI": 57.6139,
+        "DPW": 1.6,
+        "Alpha": 41
+      },
+      "observed": 2.3744,
+      "predictions": {
+        "CatBoost": 2.339902370808172,
+        "LightGBM": 2.3014945168476855,
+        "XGBoost": 2.344677788368762,
+        "AdaBoost": 2.4497003758707447,
+        "NGBoost": 2.321871467265645
+      }
+    },
+    {
+      "sample": 7,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 174.1379,
+        "BTS": 9.931,
+        "BI": 57.9641,
+        "DPW": 2,
+        "Alpha": 35
+      },
+      "observed": 2.3439,
+      "predictions": {
+        "CatBoost": 2.143165350000375,
+        "LightGBM": 2.2372296643683285,
+        "XGBoost": 2.384368044365965,
+        "AdaBoost": 2.192682799893328,
+        "NGBoost": 2.4666316648283018
+      }
+    },
+    {
+      "sample": 8,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 177.931,
+        "BTS": 10.069,
+        "BI": 57.6139,
+        "DPW": 0.4,
+        "Alpha": 61
+      },
+      "observed": 2.9047,
+      "predictions": {
+        "CatBoost": 2.8510746284202155,
+        "LightGBM": 2.9049271425050756,
+        "XGBoost": 2.8480010867768977,
+        "AdaBoost": 2.9255568530548137,
+        "NGBoost": 2.8736710146013857
+      }
+    },
+    {
+      "sample": 9,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 180.6897,
+        "BTS": 10.1379,
+        "BI": 57.4387,
+        "DPW": 0.2,
+        "Alpha": 55
+      },
+      "observed": 3.0389,
+      "predictions": {
+        "CatBoost": 2.851403445255681,
+        "LightGBM": 2.8591085025790326,
+        "XGBoost": 3.1223675471303896,
+        "AdaBoost": 3.0428127365531563,
+        "NGBoost": 2.961066433846207
+      }
+    },
+    {
+      "sample": 10,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 184.1379,
+        "BTS": 10.2069,
+        "BI": 57.0885,
+        "DPW": 0.4,
+        "Alpha": 49
+      },
+      "observed": 3.0724,
+      "predictions": {
+        "CatBoost": 2.9872756973044736,
+        "LightGBM": 2.8812517604911343,
+        "XGBoost": 3.0656706648920897,
+        "AdaBoost": 2.875571855299832,
+        "NGBoost": 3.1785691982096176
+      }
+    },
+    {
+      "sample": 11,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 192.4138,
+        "BTS": 10.3448,
+        "BI": 54.2866,
+        "DPW": 0.4,
+        "Alpha": 32
+      },
+      "observed": 3.0358,
+      "predictions": {
+        "CatBoost": 2.9960357468589938,
+        "LightGBM": 3.2245225818152456,
+        "XGBoost": 2.8970201949998526,
+        "AdaBoost": 3.0940824209029243,
+        "NGBoost": 2.958228680083731
+      }
+    },
+    {
+      "sample": 12,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 191.0345,
+        "BTS": 10.4138,
+        "BI": 54.4617,
+        "DPW": 0.4,
+        "Alpha": 34
+      },
+      "observed": 2.9505,
+      "predictions": {
+        "CatBoost": 3.1708760133612017,
+        "LightGBM": 3.114332055419778,
+        "XGBoost": 2.82147755755002,
+        "AdaBoost": 2.968105278656248,
+        "NGBoost": 3.0737995640273525
+      }
+    },
+    {
+      "sample": 13,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 191.0345,
+        "BTS": 10,
+        "BI": 53.411,
+        "DPW": 0.1,
+        "Alpha": 23
+      },
+      "observed": 2.6609,
+      "predictions": {
+        "CatBoost": 2.854411184500637,
+        "LightGBM": 2.744261346629048,
+        "XGBoost": 2.604408883888493,
+        "AdaBoost": 2.8073377701966846,
+        "NGBoost": 2.622268395432203
+      }
+    },
+    {
+      "sample": 14,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 194.4828,
+        "BTS": 9.9655,
+        "BI": 51.835,
+        "DPW": 0.4,
+        "Alpha": 33
+      },
+      "observed": 2.3043,
+      "predictions": {
+        "CatBoost": 2.320006630972706,
+        "LightGBM": 2.165181278607492,
+        "XGBoost": 2.4440512930177265,
+        "AdaBoost": 2.5082021875551614,
+        "NGBoost": 2.3603625049855244
+      }
+    },
+    {
+      "sample": 15,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 195.1724,
+        "BTS": 9.9793,
+        "BI": 51.6598,
+        "DPW": 0.4,
+        "Alpha": 30
+      },
+      "observed": 2.1732,
+      "predictions": {
+        "CatBoost": 2.4234835835283595,
+        "LightGBM": 1.9830023066918032,
+        "XGBoost": 2.314101018029935,
+        "AdaBoost": 1.958571975774563,
+        "NGBoost": 2.132607273893259
+      }
+    },
+    {
+      "sample": 16,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 188.2759,
+        "BTS": 10.5862,
+        "BI": 45.5307,
+        "DPW": 0.2,
+        "Alpha": 29
+      },
+      "observed": 2.8712,
+      "predictions": {
+        "CatBoost": 3.0100284208993324,
+        "LightGBM": 2.89125032866123,
+        "XGBoost": 2.964440358992659,
+        "AdaBoost": 2.8600641240940052,
+        "NGBoost": 2.9801221747779127
+      }
+    },
+    {
+      "sample": 17,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 188.4138,
+        "BTS": 10.6414,
+        "BI": 45.1805,
+        "DPW": 0.2,
+        "Alpha": 24
+      },
+      "observed": 2.4811,
+      "predictions": {
+        "CatBoost": 2.298404046386951,
+        "LightGBM": 2.5389903197669823,
+        "XGBoost": 2.348817124098294,
+        "AdaBoost": 2.54129761425224,
+        "NGBoost": 2.571758078641331
+      }
+    },
+    {
+      "sample": 18,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 193.1034,
+        "BTS": 11.0345,
+        "BI": 43.0791,
+        "DPW": 0.8,
+        "Alpha": 41
+      },
+      "observed": 2.0208,
+      "predictions": {
+        "CatBoost": 2.0578050532443326,
+        "LightGBM": 2.1794000143847168,
+        "XGBoost": 1.9280043213017932,
+        "AdaBoost": 2.0341157711825346,
+        "NGBoost": 1.9078364887434875
+      }
+    },
+    {
+      "sample": 19,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 182.7586,
+        "BTS": 10.1931,
+        "BI": 38.526,
+        "DPW": 0.8,
+        "Alpha": 20
+      },
+      "observed": 1.8715,
+      "predictions": {
+        "CatBoost": 1.8516111096845504,
+        "LightGBM": 1.9963500182306826,
+        "XGBoost": 1.8120259813067157,
+        "AdaBoost": 2.1127367336675547,
+        "NGBoost": 1.9064868093017644
+      }
+    },
+    {
+      "sample": 20,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 182.4138,
+        "BTS": 10.1931,
+        "BI": 38.526,
+        "DPW": 0.8,
+        "Alpha": 66
+      },
+      "observed": 1.9964,
+      "predictions": {
+        "CatBoost": 2.162255474344767,
+        "LightGBM": 1.827407108177162,
+        "XGBoost": 2.0715453170273754,
+        "AdaBoost": 1.9349146929423209,
+        "NGBoost": 1.8872482960399615
+      }
+    },
+    {
+      "sample": 21,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 182.4138,
+        "BTS": 10.3103,
+        "BI": 39.0513,
+        "DPW": 0.4,
+        "Alpha": 55
+      },
+      "observed": 2.4506,
+      "predictions": {
+        "CatBoost": 2.5249289127019523,
+        "LightGBM": 2.2866914853163305,
+        "XGBoost": 2.355834517545419,
+        "AdaBoost": 2.677533484678165,
+        "NGBoost": 2.3884974191047066
+      }
+    },
+    {
+      "sample": 22,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 192.6897,
+        "BTS": 11.4138,
+        "BI": 41.6781,
+        "DPW": 0.4,
+        "Alpha": 55
+      },
+      "observed": 2.1793,
+      "predictions": {
+        "CatBoost": 2.398894107986144,
+        "LightGBM": 2.1840351119453505,
+        "XGBoost": 2.324809860560083,
+        "AdaBoost": 2.114156985249126,
+        "NGBoost": 2.1604303209579068
+      }
+    },
+    {
+      "sample": 23,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 192.6207,
+        "BTS": 11.4345,
+        "BI": 41.8532,
+        "DPW": 0.2,
+        "Alpha": 59
+      },
+      "observed": 2.1702,
+      "predictions": {
+        "CatBoost": 2.0510572263752165,
+        "LightGBM": 2.1710482197250127,
+        "XGBoost": 2.311180809458462,
+        "AdaBoost": 1.8887190225883448,
+        "NGBoost": 2.0793786205072102
+      }
+    },
+    {
+      "sample": 24,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 164.1379,
+        "BTS": 9.4483,
+        "BI": 46.0561,
+        "DPW": 0.8,
+        "Alpha": 19
+      },
+      "observed": 2.094,
+      "predictions": {
+        "CatBoost": 2.3482782866239877,
+        "LightGBM": 2.1425585093179125,
+        "XGBoost": 2.2357269566273517,
+        "AdaBoost": 2.27629104388878,
+        "NGBoost": 2.123007201032063
+      }
+    },
+    {
+      "sample": 25,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 160.6897,
+        "BTS": 9.1724,
+        "BI": 46.0561,
+        "DPW": 1.6,
+        "Alpha": 66
+      },
+      "observed": 2.1031,
+      "predictions": {
+        "CatBoost": 2.327451447988635,
+        "LightGBM": 2.2020192466546966,
+        "XGBoost": 2.0774426025091413,
+        "AdaBoost": 2.247784188738199,
+        "NGBoost": 2.1224422973904407
+      }
+    },
+    {
+      "sample": 26,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 160.6897,
+        "BTS": 9.1586,
+        "BI": 46.0561,
+        "DPW": 1.6,
+        "Alpha": 31
+      },
+      "observed": 2.0483,
+      "predictions": {
+        "CatBoost": 2.2151254722721885,
+        "LightGBM": 2.1692585575044765,
+        "XGBoost": 2.0097597288985094,
+        "AdaBoost": 1.8077933847963934,
+        "NGBoost": 2.071354347115429
+      }
+    },
+    {
+      "sample": 27,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 144.8276,
+        "BTS": 8.8828,
+        "BI": 42.0283,
+        "DPW": 0.2,
+        "Alpha": 67
+      },
+      "observed": 2.5999,
+      "predictions": {
+        "CatBoost": 2.572756228408277,
+        "LightGBM": 2.4327378962294985,
+        "XGBoost": 2.625968325537081,
+        "AdaBoost": 2.654177301246007,
+        "NGBoost": 2.5236525220178083
+      }
+    },
+    {
+      "sample": 28,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 140,
+        "BTS": 8.8552,
+        "BI": 42.7288,
+        "DPW": 0.1,
+        "Alpha": 46
+      },
+      "observed": 2.4567,
+      "predictions": {
+        "CatBoost": 2.297742996265955,
+        "LightGBM": 2.527144492795764,
+        "XGBoost": 2.582951035690053,
+        "AdaBoost": 2.769962409662626,
+        "NGBoost": 2.4256416636647775
+      }
+    },
+    {
+      "sample": 29,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 137.2414,
+        "BTS": 8.8483,
+        "BI": 41.6781,
+        "DPW": 1.6,
+        "Alpha": 70
+      },
+      "observed": 2.1976,
+      "predictions": {
+        "CatBoost": 2.084681971366068,
+        "LightGBM": 2.300340098721262,
+        "XGBoost": 2.163458179560494,
+        "AdaBoost": 2.445271515951419,
+        "NGBoost": 2.2232145899026086
+      }
+    },
+    {
+      "sample": 30,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 136.5517,
+        "BTS": 8.8483,
+        "BI": 41.1528,
+        "DPW": 0.8,
+        "Alpha": 62
+      },
+      "observed": 2.1366,
+      "predictions": {
+        "CatBoost": 1.9177778977517048,
+        "LightGBM": 2.0824226317427126,
+        "XGBoost": 2.304046376784919,
+        "AdaBoost": 1.9746841941451312,
+        "NGBoost": 2.1228272641165074
+      }
+    },
+    {
+      "sample": 31,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 135.1724,
+        "BTS": 9.1103,
+        "BI": 40.8025,
+        "DPW": 0.4,
+        "Alpha": 29
+      },
+      "observed": 2.7767,
+      "predictions": {
+        "CatBoost": 2.645040710396576,
+        "LightGBM": 2.7898107115430624,
+        "XGBoost": 2.806883960795204,
+        "AdaBoost": 2.599097709489372,
+        "NGBoost": 2.877075649687809
+      }
+    },
+    {
+      "sample": 32,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 136.2069,
+        "BTS": 9.1724,
+        "BI": 39.9269,
+        "DPW": 0.4,
+        "Alpha": 32
+      },
+      "observed": 2.03,
+      "predictions": {
+        "CatBoost": 1.7953183011767557,
+        "LightGBM": 1.8991505253349878,
+        "XGBoost": 1.9846027585195376,
+        "AdaBoost": 1.7862492189345076,
+        "NGBoost": 2.0475253992829168
+      }
+    },
+    {
+      "sample": 33,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 137.0345,
+        "BTS": 9.2069,
+        "BI": 39.4016,
+        "DPW": 1.6,
+        "Alpha": 21
+      },
+      "observed": 2.0452,
+      "predictions": {
+        "CatBoost": 2.053630281356148,
+        "LightGBM": 1.9194692571104892,
+        "XGBoost": 2.082133710084664,
+        "AdaBoost": 2.270109595141602,
+        "NGBoost": 1.9682874570560334
+      }
+    },
+    {
+      "sample": 34,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 137.4483,
+        "BTS": 9.2276,
+        "BI": 39.2265,
+        "DPW": 0.8,
+        "Alpha": 46
+      },
+      "observed": 2.4689,
+      "predictions": {
+        "CatBoost": 2.3654359634813416,
+        "LightGBM": 2.56500272938252,
+        "XGBoost": 2.6236320649409377,
+        "AdaBoost": 2.6211437482662383,
+        "NGBoost": 2.5646296052959046
+      }
+    },
+    {
+      "sample": 35,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 139.3103,
+        "BTS": 9.1862,
+        "BI": 38.3509,
+        "DPW": 2,
+        "Alpha": 41
+      },
+      "observed": 1.8288,
+      "predictions": {
+        "CatBoost": 1.9615249789312066,
+        "LightGBM": 1.914421704661374,
+        "XGBoost": 1.975450594140608,
+        "AdaBoost": 2.006495034892218,
+        "NGBoost": 1.8867709344054588
+      }
+    },
+    {
+      "sample": 36,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 139.4483,
+        "BTS": 9.1724,
+        "BI": 38.3509,
+        "DPW": 2,
+        "Alpha": 40
+      },
+      "observed": 2.0818,
+      "predictions": {
+        "CatBoost": 2.1438056855296943,
+        "LightGBM": 2.2069051652330187,
+        "XGBoost": 1.971099212649428,
+        "AdaBoost": 2.1955815950094744,
+        "NGBoost": 2.085054269315565
+      }
+    },
+    {
+      "sample": 37,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 141.0345,
+        "BTS": 9.1448,
+        "BI": 37.8255,
+        "DPW": 1.6,
+        "Alpha": 10
+      },
+      "observed": 1.8654,
+      "predictions": {
+        "CatBoost": 2.061896579753251,
+        "LightGBM": 1.9392600115977556,
+        "XGBoost": 1.9851802672811323,
+        "AdaBoost": 1.63878335705851,
+        "NGBoost": 1.921235821607435
+      }
+    },
+    {
+      "sample": 38,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 140.6897,
+        "BTS": 9.1448,
+        "BI": 37.6504,
+        "DPW": 1.6,
+        "Alpha": 28
+      },
+      "observed": 2.097,
+      "predictions": {
+        "CatBoost": 2.1894839392318812,
+        "LightGBM": 2.2671330826296643,
+        "XGBoost": 2.2043968308322186,
+        "AdaBoost": 2.1625231019078406,
+        "NGBoost": 2.1598152130402757
+      }
+    },
+    {
+      "sample": 39,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 139.6552,
+        "BTS": 9.1724,
+        "BI": 37.125,
+        "DPW": 1.6,
+        "Alpha": 36
+      },
+      "observed": 2.3134,
+      "predictions": {
+        "CatBoost": 2.53439387248111,
+        "LightGBM": 2.4162087056095056,
+        "XGBoost": 2.3881981789792714,
+        "AdaBoost": 2.4897474850316033,
+        "NGBoost": 2.4168718666790427
+      }
+    },
+    {
+      "sample": 40,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 138.8966,
+        "BTS": 9.2069,
+        "BI": 36.5997,
+        "DPW": 0.8,
+        "Alpha": 47
+      },
+      "observed": 2.4323,
+      "predictions": {
+        "CatBoost": 2.6179335801894084,
+        "LightGBM": 2.55096089613236,
+        "XGBoost": 2.434279972092917,
+        "AdaBoost": 2.19008248895248,
+        "NGBoost": 2.4979808908745644
+      }
+    },
+    {
+      "sample": 41,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 136.4828,
+        "BTS": 9.2966,
+        "BI": 35.0236,
+        "DPW": 1.6,
+        "Alpha": 14
+      },
+      "observed": 1.7861,
+      "predictions": {
+        "CatBoost": 1.7576299595336653,
+        "LightGBM": 1.818451322515082,
+        "XGBoost": 1.6615282037855872,
+        "AdaBoost": 1.610072846093133,
+        "NGBoost": 1.780682584469065
+      }
+    },
+    {
+      "sample": 42,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 134.2069,
+        "BTS": 9.3655,
+        "BI": 34.4983,
+        "DPW": 2,
+        "Alpha": 41
+      },
+      "observed": 2.1702,
+      "predictions": {
+        "CatBoost": 2.1971515596802673,
+        "LightGBM": 2.230163325881869,
+        "XGBoost": 2.246445836037084,
+        "AdaBoost": 2.1463934211506146,
+        "NGBoost": 2.2541559400150355
+      }
+    },
+    {
+      "sample": 43,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 131.3793,
+        "BTS": 9.6207,
+        "BI": 34.3231,
+        "DPW": 2,
+        "Alpha": 44
+      },
+      "observed": 2.1671,
+      "predictions": {
+        "CatBoost": 2.419092964481933,
+        "LightGBM": 2.179266191244758,
+        "XGBoost": 2.0421088697155163,
+        "AdaBoost": 2.3467006787973044,
+        "NGBoost": 2.0644887402235566
+      }
+    },
+    {
+      "sample": 44,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 130,
+        "BTS": 9.7586,
+        "BI": 33.6227,
+        "DPW": 1.6,
+        "Alpha": 15
+      },
+      "observed": 1.649,
+      "predictions": {
+        "CatBoost": 1.8305083348908584,
+        "LightGBM": 1.7283519806636385,
+        "XGBoost": 1.7808286327550156,
+        "AdaBoost": 1.9088765531372025,
+        "NGBoost": 1.580451380403669
+      }
+    },
+    {
+      "sample": 45,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 128.6207,
+        "BTS": 9.8828,
+        "BI": 32.3969,
+        "DPW": 1.6,
+        "Alpha": 10
+      },
+      "observed": 1.7465,
+      "predictions": {
+        "CatBoost": 1.5971260666206086,
+        "LightGBM": 1.911377811660893,
+        "XGBoost": 1.7129805887031357,
+        "AdaBoost": 1.7735509329522139,
+        "NGBoost": 1.695155794662264
+      }
+    },
+    {
+      "sample": 46,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 130,
+        "BTS": 9.9172,
+        "BI": 32.0466,
+        "DPW": 1.6,
+        "Alpha": 15
+      },
+      "observed": 1.8684,
+      "predictions": {
+        "CatBoost": 1.7983751192146167,
+        "LightGBM": 2.0269120781293104,
+        "XGBoost": 1.843250542585031,
+        "AdaBoost": 1.7841226231322147,
+        "NGBoost": 1.8654619569749453
+      }
+    },
+    {
+      "sample": 47,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 131.0345,
+        "BTS": 9.931,
+        "BI": 32.0466,
+        "DPW": 0.4,
+        "Alpha": 2
+      },
+      "observed": 1.7831,
+      "predictions": {
+        "CatBoost": 1.7918571616389665,
+        "LightGBM": 1.7389035524835215,
+        "XGBoost": 1.6709658844940911,
+        "AdaBoost": 1.714674014020223,
+        "NGBoost": 1.6828528120803796
+      }
+    },
+    {
+      "sample": 48,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 131.0345,
+        "BTS": 9.931,
+        "BI": 32.0466,
+        "DPW": 0.4,
+        "Alpha": 11
+      },
+      "observed": 1.7831,
+      "predictions": {
+        "CatBoost": 1.6936525380501615,
+        "LightGBM": 1.6549218866654964,
+        "XGBoost": 1.8618404357345284,
+        "AdaBoost": 1.987214651205123,
+        "NGBoost": 1.6850101593270697
+      }
+    },
+    {
+      "sample": 49,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 128.9655,
+        "BTS": 10.0345,
+        "BI": 30.6457,
+        "DPW": 0.8,
+        "Alpha": 39
+      },
+      "observed": 2.3927,
+      "predictions": {
+        "CatBoost": 2.171357719030683,
+        "LightGBM": 2.3942298856087203,
+        "XGBoost": 2.310688606845194,
+        "AdaBoost": 2.240542622200259,
+        "NGBoost": 2.379596161330755
+      }
+    },
+    {
+      "sample": 50,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 130,
+        "BTS": 10.2345,
+        "BI": 31.171,
+        "DPW": 0.8,
+        "Alpha": 2
+      },
+      "observed": 1.2802,
+      "predictions": {
+        "CatBoost": 1.2163876452630886,
+        "LightGBM": 1.35511782622012,
+        "XGBoost": 1.4205484040952627,
+        "AdaBoost": 1.4813993559766414,
+        "NGBoost": 1.2372729586144087
+      }
+    },
+    {
+      "sample": 51,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 130.1379,
+        "BTS": 10.2621,
+        "BI": 31.171,
+        "DPW": 0.8,
+        "Alpha": 26
+      },
+      "observed": 1.8471,
+      "predictions": {
+        "CatBoost": 1.712947045779367,
+        "LightGBM": 2.043233393896663,
+        "XGBoost": 1.7264878672676063,
+        "AdaBoost": 1.9674392822819209,
+        "NGBoost": 1.8172656573335195
+      }
+    },
+    {
+      "sample": 52,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 130.2069,
+        "BTS": 10.2897,
+        "BI": 31.3461,
+        "DPW": 0.8,
+        "Alpha": 32
+      },
+      "observed": 2.2037,
+      "predictions": {
+        "CatBoost": 2.3637837945418108,
+        "LightGBM": 2.3284966902937017,
+        "XGBoost": 2.305871678206052,
+        "AdaBoost": 2.3184648576603957,
+        "NGBoost": 2.2932383078364413
+      }
+    },
+    {
+      "sample": 53,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 138.6207,
+        "BTS": 10.069,
+        "BI": 30.8208,
+        "DPW": 0.4,
+        "Alpha": 58
+      },
+      "observed": 2.4293,
+      "predictions": {
+        "CatBoost": 2.389128646828338,
+        "LightGBM": 2.2724992605443797,
+        "XGBoost": 2.4100802955494847,
+        "AdaBoost": 2.412396103675711,
+        "NGBoost": 2.500171484257551
+      }
+    },
+    {
+      "sample": 54,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 138.7586,
+        "BTS": 10.0483,
+        "BI": 30.6457,
+        "DPW": 0.8,
+        "Alpha": 55
+      },
+      "observed": 2.1275,
+      "predictions": {
+        "CatBoost": 2.208906115628522,
+        "LightGBM": 2.0223251153695085,
+        "XGBoost": 1.9736536651010035,
+        "AdaBoost": 2.2767955289001436,
+        "NGBoost": 2.0880250547263577
+      }
+    },
+    {
+      "sample": 55,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 138.7586,
+        "BTS": 10.0345,
+        "BI": 30.4706,
+        "DPW": 0.4,
+        "Alpha": 8
+      },
+      "observed": 1.713,
+      "predictions": {
+        "CatBoost": 1.6657985251360763,
+        "LightGBM": 1.6656000290942017,
+        "XGBoost": 1.879745421558284,
+        "AdaBoost": 1.5636542691716449,
+        "NGBoost": 1.5893833017427454
+      }
+    },
+    {
+      "sample": 56,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 138.6897,
+        "BTS": 10.0345,
+        "BI": 30.2954,
+        "DPW": 0.8,
+        "Alpha": 17
+      },
+      "observed": 2.0422,
+      "predictions": {
+        "CatBoost": 1.8562637739144978,
+        "LightGBM": 2.2019396163289793,
+        "XGBoost": 1.9338694409916268,
+        "AdaBoost": 2.1547779386226553,
+        "NGBoost": 1.9565973826904668
+      }
+    },
+    {
+      "sample": 57,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 138.5517,
+        "BTS": 10.0207,
+        "BI": 30.1203,
+        "DPW": 0.2,
+        "Alpha": 50
+      },
+      "observed": 2.3866,
+      "predictions": {
+        "CatBoost": 2.1959951431527345,
+        "LightGBM": 2.2707742216200537,
+        "XGBoost": 2.235422742591857,
+        "AdaBoost": 2.1213919666672174,
+        "NGBoost": 2.5133441332127537
+      }
+    },
+    {
+      "sample": 58,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 137.4483,
+        "BTS": 10.1241,
+        "BI": 30.1203,
+        "DPW": 1.6,
+        "Alpha": 69
+      },
+      "observed": 2.1397,
+      "predictions": {
+        "CatBoost": 2.116569145615306,
+        "LightGBM": 2.3215814220913327,
+        "XGBoost": 2.2820447239152317,
+        "AdaBoost": 1.9684523069877045,
+        "NGBoost": 2.2332515373743043
+      }
+    },
+    {
+      "sample": 59,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 137.2414,
+        "BTS": 10.1586,
+        "BI": 30.1203,
+        "DPW": 0.8,
+        "Alpha": 67
+      },
+      "observed": 1.8806,
+      "predictions": {
+        "CatBoost": 1.7242140539839117,
+        "LightGBM": 1.8024336027705312,
+        "XGBoost": 1.8989205868904988,
+        "AdaBoost": 1.8787736195136797,
+        "NGBoost": 1.7968794535542334
+      }
+    },
+    {
+      "sample": 60,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 136.2069,
+        "BTS": 10.2414,
+        "BI": 29.9452,
+        "DPW": 0.4,
+        "Alpha": 45
+      },
+      "observed": 1.8806,
+      "predictions": {
+        "CatBoost": 2.1248229955427176,
+        "LightGBM": 1.9655311846196954,
+        "XGBoost": 2.0431879231815873,
+        "AdaBoost": 1.7410477459665588,
+        "NGBoost": 1.874566943658758
+      }
+    },
+    {
+      "sample": 61,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 135.1724,
+        "BTS": 10.3448,
+        "BI": 29.9452,
+        "DPW": 1.6,
+        "Alpha": 7
+      },
+      "observed": 1.268,
+      "predictions": {
+        "CatBoost": 1.2466084422722616,
+        "LightGBM": 1.2399735794464308,
+        "XGBoost": 1.164060988673316,
+        "AdaBoost": 1.3116033306268462,
+        "NGBoost": 1.231606789118863
+      }
+    },
+    {
+      "sample": 62,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 134.8276,
+        "BTS": 10.3793,
+        "BI": 29.9452,
+        "DPW": 0.4,
+        "Alpha": 62
+      },
+      "observed": 2.1397,
+      "predictions": {
+        "CatBoost": 2.303940280275668,
+        "LightGBM": 2.1908199336597116,
+        "XGBoost": 2.2271600874158306,
+        "AdaBoost": 2.197351675734627,
+        "NGBoost": 2.1707520982275765
+      }
+    },
+    {
+      "sample": 63,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 134.1379,
+        "BTS": 10.4483,
+        "BI": 29.7701,
+        "DPW": 1.6,
+        "Alpha": 76
+      },
+      "observed": 1.7678,
+      "predictions": {
+        "CatBoost": 1.535046616170935,
+        "LightGBM": 1.730192607610579,
+        "XGBoost": 1.8782446059215383,
+        "AdaBoost": 1.5784110112197736,
+        "NGBoost": 1.8397291289184519
+      }
+    },
+    {
+      "sample": 64,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 133.3103,
+        "BTS": 10.531,
+        "BI": 30.1203,
+        "DPW": 0.8,
+        "Alpha": 47
+      },
+      "observed": 2.1366,
+      "predictions": {
+        "CatBoost": 2.3371322006512742,
+        "LightGBM": 1.9650320864333617,
+        "XGBoost": 2.0318347402163983,
+        "AdaBoost": 2.32202576995724,
+        "NGBoost": 2.2579242195212768
+      }
+    },
+    {
+      "sample": 65,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 133.4138,
+        "BTS": 10.5172,
+        "BI": 30.4706,
+        "DPW": 1.6,
+        "Alpha": 18
+      },
+      "observed": 1.6032,
+      "predictions": {
+        "CatBoost": 1.4367991035657937,
+        "LightGBM": 1.6537254085785433,
+        "XGBoost": 1.463086217698125,
+        "AdaBoost": 1.7367377621609816,
+        "NGBoost": 1.5645198341575959
+      }
+    },
+    {
+      "sample": 66,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 134.1379,
+        "BTS": 10.469,
+        "BI": 31.5213,
+        "DPW": 0.8,
+        "Alpha": 19
+      },
+      "observed": 2.0513,
+      "predictions": {
+        "CatBoost": 2.2311245586713184,
+        "LightGBM": 2.181723677484653,
+        "XGBoost": 2.0411558898302333,
+        "AdaBoost": 2.2721326131822916,
+        "NGBoost": 2.1216405328478523
+      }
+    },
+    {
+      "sample": 67,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 134.2759,
+        "BTS": 10.4552,
+        "BI": 31.6964,
+        "DPW": 0.4,
+        "Alpha": 30
+      },
+      "observed": 2.4354,
+      "predictions": {
+        "CatBoost": 2.6511771071962045,
+        "LightGBM": 2.3677217227795695,
+        "XGBoost": 2.3903694715919226,
+        "AdaBoost": 2.2480636694894924,
+        "NGBoost": 2.409649779901235
+      }
+    },
+    {
+      "sample": 68,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 134.2759,
+        "BTS": 10.4483,
+        "BI": 31.6964,
+        "DPW": 0.4,
+        "Alpha": 40
+      },
+      "observed": 2.4201,
+      "predictions": {
+        "CatBoost": 2.369777073639667,
+        "LightGBM": 2.5221060126970474,
+        "XGBoost": 2.3052844865670536,
+        "AdaBoost": 2.281991023234108,
+        "NGBoost": 2.471658703345736
+      }
+    },
+    {
+      "sample": 69,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 134.2759,
+        "BTS": 10.3724,
+        "BI": 32.7471,
+        "DPW": 1.6,
+        "Alpha": 4
+      },
+      "observed": 1.6734,
+      "predictions": {
+        "CatBoost": 1.6756948048592073,
+        "LightGBM": 1.5324913957621504,
+        "XGBoost": 1.544932715197982,
+        "AdaBoost": 1.8865926381426157,
+        "NGBoost": 1.6222597517549002
+      }
+    },
+    {
+      "sample": 70,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 133.931,
+        "BTS": 10.2759,
+        "BI": 32.7471,
+        "DPW": 0.4,
+        "Alpha": 81
+      },
+      "observed": 2.1153,
+      "predictions": {
+        "CatBoost": 2.1197247296221855,
+        "LightGBM": 2.1184741300913257,
+        "XGBoost": 2.19534663285246,
+        "AdaBoost": 2.151705998464236,
+        "NGBoost": 2.1394546273629396
+      }
+    },
+    {
+      "sample": 71,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 133.7931,
+        "BTS": 10.0552,
+        "BI": 32.572,
+        "DPW": 0.4,
+        "Alpha": 60
+      },
+      "observed": 2.1732,
+      "predictions": {
+        "CatBoost": 2.2471113767792024,
+        "LightGBM": 1.9907551192071558,
+        "XGBoost": 2.115419595339445,
+        "AdaBoost": 1.8875448484354749,
+        "NGBoost": 2.09567320723599
+      }
+    },
+    {
+      "sample": 72,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 143.4483,
+        "BTS": 9.4345,
+        "BI": 33.2724,
+        "DPW": 1.6,
+        "Alpha": 33
+      },
+      "observed": 2.2769,
+      "predictions": {
+        "CatBoost": 2.3261130887864057,
+        "LightGBM": 2.1032345720709316,
+        "XGBoost": 2.296661132236174,
+        "AdaBoost": 2.3868796578752907,
+        "NGBoost": 2.2989067438926285
+      }
+    },
+    {
+      "sample": 73,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 145.3793,
+        "BTS": 9.1379,
+        "BI": 34.4983,
+        "DPW": 1.6,
+        "Alpha": 71
+      },
+      "observed": 2.1184,
+      "predictions": {
+        "CatBoost": 1.9647546718397846,
+        "LightGBM": 2.1749404117425746,
+        "XGBoost": 2.019238242395502,
+        "AdaBoost": 1.9418183661205384,
+        "NGBoost": 2.141319738856737
+      }
+    },
+    {
+      "sample": 74,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 146.2069,
+        "BTS": 8.7793,
+        "BI": 35.1987,
+        "DPW": 0.4,
+        "Alpha": 32
+      },
+      "observed": 2.4719,
+      "predictions": {
+        "CatBoost": 2.603022683365665,
+        "LightGBM": 2.282926533955675,
+        "XGBoost": 2.509400456494195,
+        "AdaBoost": 2.714916943570504,
+        "NGBoost": 2.5415369316494014
+      }
+    },
+    {
+      "sample": 75,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 145.8621,
+        "BTS": 8.5862,
+        "BI": 35.3739,
+        "DPW": 0.8,
+        "Alpha": 61
+      },
+      "observed": 2.0025,
+      "predictions": {
+        "CatBoost": 1.8483891011601699,
+        "LightGBM": 1.98013741782036,
+        "XGBoost": 2.1567592832771827,
+        "AdaBoost": 1.82865846575885,
+        "NGBoost": 2.0156449113522568
+      }
+    },
+    {
+      "sample": 76,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 137.5172,
+        "BTS": 8,
+        "BI": 35.549,
+        "DPW": 1.6,
+        "Alpha": 10
+      },
+      "observed": 1.5027,
+      "predictions": {
+        "CatBoost": 1.5945419172959363,
+        "LightGBM": 1.3207290500214133,
+        "XGBoost": 1.4703191592318945,
+        "AdaBoost": 1.5319769223200221,
+        "NGBoost": 1.6155579491927607
+      }
+    },
+    {
+      "sample": 77,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 140.6897,
+        "BTS": 7.7241,
+        "BI": 35.8992,
+        "DPW": 0.1,
+        "Alpha": 15
+      },
+      "observed": 2.4719,
+      "predictions": {
+        "CatBoost": 2.5805060125328163,
+        "LightGBM": 2.3357204892560692,
+        "XGBoost": 2.5012739152771157,
+        "AdaBoost": 2.316491567148501,
+        "NGBoost": 2.555399897040909
+      }
+    },
+    {
+      "sample": 78,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 145.5172,
+        "BTS": 7.6897,
+        "BI": 38.1757,
+        "DPW": 0.8,
+        "Alpha": 52
+      },
+      "observed": 2.3531,
+      "predictions": {
+        "CatBoost": 2.5318781331099895,
+        "LightGBM": 2.2252137567021437,
+        "XGBoost": 2.308532304282039,
+        "AdaBoost": 2.265126446493566,
+        "NGBoost": 2.262587572495016
+      }
+    },
+    {
+      "sample": 79,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 158.6207,
+        "BTS": 8.6552,
+        "BI": 36.5997,
+        "DPW": 0.1,
+        "Alpha": 36
+      },
+      "observed": 2.0696,
+      "predictions": {
+        "CatBoost": 2.2593308282583293,
+        "LightGBM": 2.2081247760670837,
+        "XGBoost": 2.170050089183506,
+        "AdaBoost": 2.0729846596603094,
+        "NGBoost": 2.058170819633428
+      }
+    },
+    {
+      "sample": 80,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 158.9655,
+        "BTS": 8.7103,
+        "BI": 36.2494,
+        "DPW": 0.2,
+        "Alpha": 74
+      },
+      "observed": 2.2769,
+      "predictions": {
+        "CatBoost": 2.0890223353114736,
+        "LightGBM": 2.4309170095558854,
+        "XGBoost": 2.212401123621518,
+        "AdaBoost": 2.0402387697717907,
+        "NGBoost": 2.340532091990102
+      }
+    },
+    {
+      "sample": 81,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 159.3103,
+        "BTS": 8.7586,
+        "BI": 36.0743,
+        "DPW": 0.8,
+        "Alpha": 35
+      },
+      "observed": 2.161,
+      "predictions": {
+        "CatBoost": 2.106852274543227,
+        "LightGBM": 2.2804629004189327,
+        "XGBoost": 2.095875600449558,
+        "AdaBoost": 2.1548185527092825,
+        "NGBoost": 2.2550505280552264
+      }
+    },
+    {
+      "sample": 82,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 159.3103,
+        "BTS": 8.7586,
+        "BI": 36.0743,
+        "DPW": 0.8,
+        "Alpha": 78
+      },
+      "observed": 2.606,
+      "predictions": {
+        "CatBoost": 2.462036892771129,
+        "LightGBM": 2.6915471632461214,
+        "XGBoost": 2.649317786971724,
+        "AdaBoost": 2.5482876477759038,
+        "NGBoost": 2.557650347062116
+      }
+    },
+    {
+      "sample": 83,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 160.3448,
+        "BTS": 8.9655,
+        "BI": 35.1987,
+        "DPW": 0.8,
+        "Alpha": 26
+      },
+      "observed": 1.9141,
+      "predictions": {
+        "CatBoost": 1.9163381897860123,
+        "LightGBM": 1.8976049394972843,
+        "XGBoost": 1.7752695832401306,
+        "AdaBoost": 1.804646790557717,
+        "NGBoost": 1.9350282624995063
+      }
+    },
+    {
+      "sample": 84,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 159.5862,
+        "BTS": 9.3103,
+        "BI": 36.2494,
+        "DPW": 0.4,
+        "Alpha": 20
+      },
+      "observed": 2.2555,
+      "predictions": {
+        "CatBoost": 2.172859757270374,
+        "LightGBM": 2.2233534622371365,
+        "XGBoost": 2.321963267362198,
+        "AdaBoost": 2.3504772311161117,
+        "NGBoost": 2.248670694202718
+      }
+    },
+    {
+      "sample": 85,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 153.7931,
+        "BTS": 9.6207,
+        "BI": 34.6734,
+        "DPW": 0.8,
+        "Alpha": 52
+      },
+      "observed": 1.8501,
+      "predictions": {
+        "CatBoost": 1.607258292420755,
+        "LightGBM": 1.8629830791197737,
+        "XGBoost": 1.7444437266133666,
+        "AdaBoost": 1.747969363657373,
+        "NGBoost": 1.8114074149140407
+      }
+    },
+    {
+      "sample": 86,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 154.4828,
+        "BTS": 10.1034,
+        "BI": 33.2724,
+        "DPW": 2,
+        "Alpha": 52
+      },
+      "observed": 1.5789,
+      "predictions": {
+        "CatBoost": 1.6483559910447771,
+        "LightGBM": 1.770787106456816,
+        "XGBoost": 1.673417625316074,
+        "AdaBoost": 1.5399291196993192,
+        "NGBoost": 1.5989351030561723
+      }
+    },
+    {
+      "sample": 87,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 157.931,
+        "BTS": 10.1931,
+        "BI": 32.7471,
+        "DPW": 1.6,
+        "Alpha": 10
+      },
+      "observed": 1.5088,
+      "predictions": {
+        "CatBoost": 1.5176744653176335,
+        "LightGBM": 1.5768726901708527,
+        "XGBoost": 1.5768239084326396,
+        "AdaBoost": 1.448228359806671,
+        "NGBoost": 1.427404692892831
+      }
+    },
+    {
+      "sample": 88,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 160.3448,
+        "BTS": 10.1517,
+        "BI": 32.3969,
+        "DPW": 0.1,
+        "Alpha": 70
+      },
+      "observed": 2.3592,
+      "predictions": {
+        "CatBoost": 2.3680866681821473,
+        "LightGBM": 2.401781785238222,
+        "XGBoost": 2.431418514923467,
+        "AdaBoost": 2.3633690279269572,
+        "NGBoost": 2.448502387575725
+      }
+    },
+    {
+      "sample": 89,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 163.2414,
+        "BTS": 9.8621,
+        "BI": 32.3969,
+        "DPW": 0.8,
+        "Alpha": 21
+      },
+      "observed": 1.8227,
+      "predictions": {
+        "CatBoost": 1.8709153867132633,
+        "LightGBM": 1.6353437741341927,
+        "XGBoost": 1.8909404918916637,
+        "AdaBoost": 2.0411982965293944,
+        "NGBoost": 1.8464522057086141
+      }
+    },
+    {
+      "sample": 90,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 164.3448,
+        "BTS": 9.6345,
+        "BI": 32.3969,
+        "DPW": 0.4,
+        "Alpha": 4
+      },
+      "observed": 1.4966,
+      "predictions": {
+        "CatBoost": 1.4236760440865295,
+        "LightGBM": 1.3854149876444815,
+        "XGBoost": 1.6763957367122153,
+        "AdaBoost": 1.3049630708725104,
+        "NGBoost": 1.5690609284753312
+      }
+    },
+    {
+      "sample": 91,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 166.4138,
+        "BTS": 9.7655,
+        "BI": 29.7701,
+        "DPW": 0.4,
+        "Alpha": 74
+      },
+      "observed": 2.0513,
+      "predictions": {
+        "CatBoost": 2.059810656003726,
+        "LightGBM": 2.238547831471091,
+        "XGBoost": 2.2032725785027867,
+        "AdaBoost": 1.9292234671680688,
+        "NGBoost": 2.062803092048539
+      }
+    },
+    {
+      "sample": 92,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 173.1034,
+        "BTS": 9.8069,
+        "BI": 30.9959,
+        "DPW": 0.8,
+        "Alpha": 33
+      },
+      "observed": 1.841,
+      "predictions": {
+        "CatBoost": 2.069813950626893,
+        "LightGBM": 1.841442567309013,
+        "XGBoost": 1.74013769415849,
+        "AdaBoost": 1.718799662999929,
+        "NGBoost": 1.8858859366157181
+      }
+    },
+    {
+      "sample": 93,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 173.1034,
+        "BTS": 9.8276,
+        "BI": 31.171,
+        "DPW": 0.8,
+        "Alpha": 11
+      },
+      "observed": 1.3838,
+      "predictions": {
+        "CatBoost": 1.4939571452023885,
+        "LightGBM": 1.398701339244188,
+        "XGBoost": 1.317308108170746,
+        "AdaBoost": 1.2852566826922491,
+        "NGBoost": 1.5128748492467916
+      }
+    },
+    {
+      "sample": 94,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 174.1379,
+        "BTS": 9.9655,
+        "BI": 30.9959,
+        "DPW": 0.8,
+        "Alpha": 37
+      },
+      "observed": 1.9568,
+      "predictions": {
+        "CatBoost": 1.9755098156013051,
+        "LightGBM": 1.8092071280030406,
+        "XGBoost": 1.9254716532996896,
+        "AdaBoost": 1.8597838816261338,
+        "NGBoost": 1.8700127261481572
+      }
+    },
+    {
+      "sample": 95,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 174.4828,
+        "BTS": 10.069,
+        "BI": 30.8208,
+        "DPW": 0.1,
+        "Alpha": 4
+      },
+      "observed": 1.8501,
+      "predictions": {
+        "CatBoost": 1.643472510501438,
+        "LightGBM": 1.8727819443782792,
+        "XGBoost": 1.9326492314844046,
+        "AdaBoost": 1.6361145136586102,
+        "NGBoost": 1.9359478588361607
+      }
+    },
+    {
+      "sample": 96,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 175.1724,
+        "BTS": 10.2069,
+        "BI": 30.4706,
+        "DPW": 0.4,
+        "Alpha": 56
+      },
+      "observed": 1.9507,
+      "predictions": {
+        "CatBoost": 1.9963821517746598,
+        "LightGBM": 1.8164614971371242,
+        "XGBoost": 1.8972082790694365,
+        "AdaBoost": 1.985468555509503,
+        "NGBoost": 1.9012663181323566
+      }
+    },
+    {
+      "sample": 97,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 176,
+        "BTS": 10.3448,
+        "BI": 30.2954,
+        "DPW": 2,
+        "Alpha": 71
+      },
+      "observed": 1.5972,
+      "predictions": {
+        "CatBoost": 1.414211046499443,
+        "LightGBM": 1.7347025307027217,
+        "XGBoost": 1.517005519538261,
+        "AdaBoost": 1.5162247324998563,
+        "NGBoost": 1.5309804562154519
+      }
+    },
+    {
+      "sample": 98,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 176.8276,
+        "BTS": 10.5517,
+        "BI": 30.1203,
+        "DPW": 1.6,
+        "Alpha": 88
+      },
+      "observed": 1.8776,
+      "predictions": {
+        "CatBoost": 1.9136200054901753,
+        "LightGBM": 2.070933767722497,
+        "XGBoost": 1.7520212243794393,
+        "AdaBoost": 1.6840037297083652,
+        "NGBoost": 1.8047895892506736
+      }
+    },
+    {
+      "sample": 99,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 176.8276,
+        "BTS": 10.5517,
+        "BI": 30.1203,
+        "DPW": 1.6,
+        "Alpha": 77
+      },
+      "observed": 1.8776,
+      "predictions": {
+        "CatBoost": 1.7935218708786846,
+        "LightGBM": 1.977886916335503,
+        "XGBoost": 1.75403328431567,
+        "AdaBoost": 1.8619968830607072,
+        "NGBoost": 1.9888910845068999
+      }
+    },
+    {
+      "sample": 100,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 176.9655,
+        "BTS": 10.5517,
+        "BI": 29.9452,
+        "DPW": 0.4,
+        "Alpha": 89
+      },
+      "observed": 2.1062,
+      "predictions": {
+        "CatBoost": 1.9309567439083064,
+        "LightGBM": 2.207950152910633,
+        "XGBoost": 1.9708858398883637,
+        "AdaBoost": 2.217510529035129,
+        "NGBoost": 2.2094896110858318
+      }
+    },
+    {
+      "sample": 101,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 175.8621,
+        "BTS": 10.5517,
+        "BI": 29.7701,
+        "DPW": 2,
+        "Alpha": 66
+      },
+      "observed": 1.6368,
+      "predictions": {
+        "CatBoost": 1.529797789586204,
+        "LightGBM": 1.7871920500747593,
+        "XGBoost": 1.6091539695248878,
+        "AdaBoost": 1.8829326769806196,
+        "NGBoost": 1.5634605980338785
+      }
+    },
+    {
+      "sample": 102,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 175.2414,
+        "BTS": 10.5379,
+        "BI": 29.7701,
+        "DPW": 2,
+        "Alpha": 79
+      },
+      "observed": 1.5149,
+      "predictions": {
+        "CatBoost": 1.6124172199878206,
+        "LightGBM": 1.5337599979109584,
+        "XGBoost": 1.560630565803905,
+        "AdaBoost": 1.4232506680554868,
+        "NGBoost": 1.5124833757975669
+      }
+    },
+    {
+      "sample": 103,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 173.1034,
+        "BTS": 10.5517,
+        "BI": 29.7701,
+        "DPW": 1.6,
+        "Alpha": 63
+      },
+      "observed": 2.1732,
+      "predictions": {
+        "CatBoost": 2.2834748571803987,
+        "LightGBM": 2.2136561859273174,
+        "XGBoost": 2.169377753147564,
+        "AdaBoost": 2.250906694410613,
+        "NGBoost": 2.209712532146726
+      }
+    },
+    {
+      "sample": 104,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 156.8966,
+        "BTS": 10.6552,
+        "BI": 29.7701,
+        "DPW": 0.8,
+        "Alpha": 51
+      },
+      "observed": 2.161,
+      "predictions": {
+        "CatBoost": 2.0492091224071314,
+        "LightGBM": 2.3346649104869615,
+        "XGBoost": 2.0946232436082264,
+        "AdaBoost": 2.2768409033161614,
+        "NGBoost": 2.2025736399394784
+      }
+    },
+    {
+      "sample": 105,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 150.6897,
+        "BTS": 10.7931,
+        "BI": 30.2954,
+        "DPW": 1.6,
+        "Alpha": 81
+      },
+      "observed": 1.9782,
+      "predictions": {
+        "CatBoost": 1.869570605478638,
+        "LightGBM": 1.7991584149947177,
+        "XGBoost": 1.8291883821010604,
+        "AdaBoost": 2.1607130816020925,
+        "NGBoost": 2.000432732085886
+      }
+    },
+    {
+      "sample": 106,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 147.5862,
+        "BTS": 10.8483,
+        "BI": 30.4706,
+        "DPW": 2,
+        "Alpha": 44
+      },
+      "observed": 2.0879,
+      "predictions": {
+        "CatBoost": 2.25647627902641,
+        "LightGBM": 1.9395456309009094,
+        "XGBoost": 2.1526393656995366,
+        "AdaBoost": 1.947650225605928,
+        "NGBoost": 2.1574634294705075
+      }
+    },
+    {
+      "sample": 107,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 147.0345,
+        "BTS": 10.8276,
+        "BI": 28.8945,
+        "DPW": 2,
+        "Alpha": 86
+      },
+      "observed": 1.7739,
+      "predictions": {
+        "CatBoost": 1.7876482829918356,
+        "LightGBM": 1.8323108731754034,
+        "XGBoost": 1.8617111539928817,
+        "AdaBoost": 1.611898137108998,
+        "NGBoost": 1.8403787109218188
+      }
+    },
+    {
+      "sample": 108,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 145.5862,
+        "BTS": 10.7241,
+        "BI": 28.5443,
+        "DPW": 1.6,
+        "Alpha": 72
+      },
+      "observed": 1.9964,
+      "predictions": {
+        "CatBoost": 1.9996739425884316,
+        "LightGBM": 1.8437904743074045,
+        "XGBoost": 1.8652381465619985,
+        "AdaBoost": 2.032973984923101,
+        "NGBoost": 2.0015542857028015
+      }
+    },
+    {
+      "sample": 109,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 144.8276,
+        "BTS": 10.6552,
+        "BI": 28.5443,
+        "DPW": 2,
+        "Alpha": 70
+      },
+      "observed": 1.844,
+      "predictions": {
+        "CatBoost": 1.8285402359211191,
+        "LightGBM": 1.9520635604444319,
+        "XGBoost": 1.8606466170576195,
+        "AdaBoost": 2.118689673425004,
+        "NGBoost": 1.8980570309007416
+      }
+    },
+    {
+      "sample": 110,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 140.6897,
+        "BTS": 10.3448,
+        "BI": 28.3691,
+        "DPW": 1.6,
+        "Alpha": 68
+      },
+      "observed": 2.1549,
+      "predictions": {
+        "CatBoost": 2.1085866600064986,
+        "LightGBM": 2.0394733277614594,
+        "XGBoost": 2.002453969966439,
+        "AdaBoost": 2.4047406500877324,
+        "NGBoost": 2.1107011522502503
+      }
+    },
+    {
+      "sample": 111,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 125.5172,
+        "BTS": 10.3103,
+        "BI": 28.8945,
+        "DPW": 2,
+        "Alpha": 70
+      },
+      "observed": 1.7008,
+      "predictions": {
+        "CatBoost": 1.4934108187432764,
+        "LightGBM": 1.686869316918298,
+        "XGBoost": 1.807489658622104,
+        "AdaBoost": 1.7670936478772634,
+        "NGBoost": 1.8185055926922071
+      }
+    },
+    {
+      "sample": 112,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 123.1034,
+        "BTS": 10.1724,
+        "BI": 29.2447,
+        "DPW": 0.8,
+        "Alpha": 10
+      },
+      "observed": 1.46,
+      "predictions": {
+        "CatBoost": 1.6688822973172446,
+        "LightGBM": 1.3955724108591716,
+        "XGBoost": 1.501066329623649,
+        "AdaBoost": 1.3649558761714398,
+        "NGBoost": 1.455217143582955
+      }
+    },
+    {
+      "sample": 113,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 122.2759,
+        "BTS": 10.1517,
+        "BI": 29.2447,
+        "DPW": 0.8,
+        "Alpha": 57
+      },
+      "observed": 2.2342,
+      "predictions": {
+        "CatBoost": 2.4851481774675577,
+        "LightGBM": 2.4310032612156243,
+        "XGBoost": 2.3552384127528767,
+        "AdaBoost": 2.0671607298126955,
+        "NGBoost": 2.3015676732131882
+      }
+    },
+    {
+      "sample": 114,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 121.7241,
+        "BTS": 10.1034,
+        "BI": 29.4198,
+        "DPW": 0.8,
+        "Alpha": 36
+      },
+      "observed": 1.8715,
+      "predictions": {
+        "CatBoost": 2.1182125691097,
+        "LightGBM": 1.8403487663705445,
+        "XGBoost": 2.041353046145207,
+        "AdaBoost": 2.0536830167197273,
+        "NGBoost": 1.7943200344385062
+      }
+    },
+    {
+      "sample": 115,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 121.6552,
+        "BTS": 9.8621,
+        "BI": 29.595,
+        "DPW": 0.8,
+        "Alpha": 56
+      },
+      "observed": 1.8197,
+      "predictions": {
+        "CatBoost": 1.6775775543506986,
+        "LightGBM": 1.9189126572846118,
+        "XGBoost": 1.928639587406557,
+        "AdaBoost": 2.0375385265672845,
+        "NGBoost": 1.7455144120427921
+      }
+    },
+    {
+      "sample": 116,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 121.6552,
+        "BTS": 9.7586,
+        "BI": 29.595,
+        "DPW": 0.8,
+        "Alpha": 80
+      },
+      "observed": 2.6396,
+      "predictions": {
+        "CatBoost": 2.4591382067749565,
+        "LightGBM": 2.809665664332768,
+        "XGBoost": 2.7951975413451624,
+        "AdaBoost": 2.8490977713582066,
+        "NGBoost": 2.5248203751437046
+      }
+    },
+    {
+      "sample": 117,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 120.6897,
+        "BTS": 8.9655,
+        "BI": 29.4198,
+        "DPW": 0.8,
+        "Alpha": 68
+      },
+      "observed": 1.9446,
+      "predictions": {
+        "CatBoost": 1.7217227916610527,
+        "LightGBM": 1.93420570367198,
+        "XGBoost": 2.111167428806906,
+        "AdaBoost": 1.726705858413998,
+        "NGBoost": 1.9443918652256043
+      }
+    },
+    {
+      "sample": 118,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 119.6552,
+        "BTS": 8.8414,
+        "BI": 29.0696,
+        "DPW": 0.2,
+        "Alpha": 60
+      },
+      "observed": 1.9721,
+      "predictions": {
+        "CatBoost": 2.214502922635127,
+        "LightGBM": 1.9411012182338998,
+        "XGBoost": 2.028260312981819,
+        "AdaBoost": 1.9839902744485596,
+        "NGBoost": 2.0810481796842217
+      }
+    },
+    {
+      "sample": 119,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 118.2759,
+        "BTS": 8.6552,
+        "BI": 28.5443,
+        "DPW": 0.8,
+        "Alpha": 71
+      },
+      "observed": 2.0117,
+      "predictions": {
+        "CatBoost": 2.0909656048374425,
+        "LightGBM": 1.8748246398524924,
+        "XGBoost": 2.1079280899066744,
+        "AdaBoost": 2.1218659327850737,
+        "NGBoost": 2.143303721693992
+      }
+    },
+    {
+      "sample": 120,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 118.2759,
+        "BTS": 8.6207,
+        "BI": 28.5443,
+        "DPW": 0.8,
+        "Alpha": 57
+      },
+      "observed": 2.222,
+      "predictions": {
+        "CatBoost": 2.041945187844175,
+        "LightGBM": 2.2071382660871417,
+        "XGBoost": 2.369809975450321,
+        "AdaBoost": 2.286078001658563,
+        "NGBoost": 2.2854883674709585
+      }
+    },
+    {
+      "sample": 121,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 118.9655,
+        "BTS": 8.1034,
+        "BI": 27.1433,
+        "DPW": 1.6,
+        "Alpha": 22
+      },
+      "observed": 1.6764,
+      "predictions": {
+        "CatBoost": 1.8042615817845755,
+        "LightGBM": 1.594047194918978,
+        "XGBoost": 1.8330016217654461,
+        "AdaBoost": 1.4603425800250929,
+        "NGBoost": 1.6726429397837057
+      }
+    },
+    {
+      "sample": 122,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 124.4828,
+        "BTS": 8.3103,
+        "BI": 26.7931,
+        "DPW": 1.6,
+        "Alpha": 82
+      },
+      "observed": 1.7831,
+      "predictions": {
+        "CatBoost": 1.6782553839237897,
+        "LightGBM": 1.592412893473728,
+        "XGBoost": 1.910025161310022,
+        "AdaBoost": 2.011638718114069,
+        "NGBoost": 1.8047159068577607
+      }
+    },
+    {
+      "sample": 123,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 124.9655,
+        "BTS": 8.3103,
+        "BI": 27.1433,
+        "DPW": 1.6,
+        "Alpha": 83
+      },
+      "observed": 2.2068,
+      "predictions": {
+        "CatBoost": 2.0964881786602065,
+        "LightGBM": 2.344892276206679,
+        "XGBoost": 2.143588057564945,
+        "AdaBoost": 2.1455515885959953,
+        "NGBoost": 2.1449676189301745
+      }
+    },
+    {
+      "sample": 124,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 125.1724,
+        "BTS": 8.3103,
+        "BI": 27.1433,
+        "DPW": 1.6,
+        "Alpha": 64
+      },
+      "observed": 2.2189,
+      "predictions": {
+        "CatBoost": 2.168082557653856,
+        "LightGBM": 2.358429514891997,
+        "XGBoost": 2.3413692643126787,
+        "AdaBoost": 2.068350347733063,
+        "NGBoost": 2.1824076513239596
+      }
+    },
+    {
+      "sample": 125,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 125.1724,
+        "BTS": 8.3103,
+        "BI": 27.3184,
+        "DPW": 0.2,
+        "Alpha": 88
+      },
+      "observed": 2.222,
+      "predictions": {
+        "CatBoost": 2.113502198688108,
+        "LightGBM": 2.23141344503314,
+        "XGBoost": 2.351376553695797,
+        "AdaBoost": 2.1783339797442665,
+        "NGBoost": 2.1640601746083155
+      }
+    },
+    {
+      "sample": 126,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 129.2414,
+        "BTS": 8.1724,
+        "BI": 28.5443,
+        "DPW": 0.8,
+        "Alpha": 28
+      },
+      "observed": 1.9782,
+      "predictions": {
+        "CatBoost": 2.034988287325866,
+        "LightGBM": 1.9720716695904263,
+        "XGBoost": 1.9460257942890486,
+        "AdaBoost": 1.753810839834794,
+        "NGBoost": 2.0277975780414264
+      }
+    },
+    {
+      "sample": 127,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 129.2069,
+        "BTS": 8.1931,
+        "BI": 28.7194,
+        "DPW": 0.8,
+        "Alpha": 69
+      },
+      "observed": 1.844,
+      "predictions": {
+        "CatBoost": 1.983989889075397,
+        "LightGBM": 1.7381061309817605,
+        "XGBoost": 1.7478452964942917,
+        "AdaBoost": 1.6356172679776821,
+        "NGBoost": 1.9043382171108543
+      }
+    },
+    {
+      "sample": 128,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 128.9655,
+        "BTS": 8.2414,
+        "BI": 28.8945,
+        "DPW": 1.6,
+        "Alpha": 50
+      },
+      "observed": 1.6734,
+      "predictions": {
+        "CatBoost": 1.5200360802593245,
+        "LightGBM": 1.7675027632047484,
+        "XGBoost": 1.5902052859540903,
+        "AdaBoost": 1.6790844205438635,
+        "NGBoost": 1.7413030798221043
+      }
+    },
+    {
+      "sample": 129,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 126.8966,
+        "BTS": 8.4,
+        "BI": 28.5443,
+        "DPW": 2,
+        "Alpha": 59
+      },
+      "observed": 1.5179,
+      "predictions": {
+        "CatBoost": 1.6354910967253709,
+        "LightGBM": 1.5201698728355904,
+        "XGBoost": 1.500431019616767,
+        "AdaBoost": 1.6327997028920052,
+        "NGBoost": 1.5855401388223185
+      }
+    },
+    {
+      "sample": 130,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 125.1034,
+        "BTS": 8.5655,
+        "BI": 28.0189,
+        "DPW": 1.6,
+        "Alpha": 25
+      },
+      "observed": 1.652,
+      "predictions": {
+        "CatBoost": 1.5437481572050265,
+        "LightGBM": 1.6479390503369014,
+        "XGBoost": 1.8215239154931637,
+        "AdaBoost": 1.5859117249234336,
+        "NGBoost": 1.703360031525935
+      }
+    },
+    {
+      "sample": 131,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 122.931,
+        "BTS": 8.7586,
+        "BI": 27.4935,
+        "DPW": 0.05,
+        "Alpha": 66
+      },
+      "observed": 2.3561,
+      "predictions": {
+        "CatBoost": 2.121400059404515,
+        "LightGBM": 2.5478947747192087,
+        "XGBoost": 2.431207066015756,
+        "AdaBoost": 2.2140439769128926,
+        "NGBoost": 2.2818459793047885
+      }
+    },
+    {
+      "sample": 132,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 123.3793,
+        "BTS": 8.931,
+        "BI": 27.1433,
+        "DPW": 1.6,
+        "Alpha": 86
+      },
+      "observed": 2.0818,
+      "predictions": {
+        "CatBoost": 2.0630897250428135,
+        "LightGBM": 1.9820871258598203,
+        "XGBoost": 2.24773731629068,
+        "AdaBoost": 1.8470284607504273,
+        "NGBoost": 2.009498751005874
+      }
+    },
+    {
+      "sample": 133,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 123.3793,
+        "BTS": 8.8966,
+        "BI": 26.618,
+        "DPW": 2,
+        "Alpha": 57
+      },
+      "observed": 1.9964,
+      "predictions": {
+        "CatBoost": 2.2202521975979637,
+        "LightGBM": 1.9907307722129852,
+        "XGBoost": 1.890964610034145,
+        "AdaBoost": 2.1611334115079956,
+        "NGBoost": 2.112665185674884
+      }
+    },
+    {
+      "sample": 134,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 129.7241,
+        "BTS": 8.9655,
+        "BI": 26.2677,
+        "DPW": 0.4,
+        "Alpha": 64
+      },
+      "observed": 2.0208,
+      "predictions": {
+        "CatBoost": 1.8566069349062293,
+        "LightGBM": 1.9999804753890866,
+        "XGBoost": 2.177303765654968,
+        "AdaBoost": 2.2688077448087,
+        "NGBoost": 2.086187340624173
+      }
+    },
+    {
+      "sample": 135,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 134.4828,
+        "BTS": 9,
+        "BI": 26.2677,
+        "DPW": 0.2,
+        "Alpha": 73
+      },
+      "observed": 2.0086,
+      "predictions": {
+        "CatBoost": 2.019187577194683,
+        "LightGBM": 2.1954734623046237,
+        "XGBoost": 1.9871766201801533,
+        "AdaBoost": 2.0609868364785124,
+        "NGBoost": 1.9116402312023923
+      }
+    },
+    {
+      "sample": 136,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 136.2069,
+        "BTS": 9.0345,
+        "BI": 26.2677,
+        "DPW": 1.6,
+        "Alpha": 62
+      },
+      "observed": 1.5606,
+      "predictions": {
+        "CatBoost": 1.3819570478598517,
+        "LightGBM": 1.3755966407362448,
+        "XGBoost": 1.478828377257371,
+        "AdaBoost": 1.80545986311196,
+        "NGBoost": 1.5614218481200905
+      }
+    },
+    {
+      "sample": 137,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 139.3103,
+        "BTS": 9.2414,
+        "BI": 26.2677,
+        "DPW": 2,
+        "Alpha": 11
+      },
+      "observed": 1.271,
+      "predictions": {
+        "CatBoost": 1.3727757428319942,
+        "LightGBM": 1.4544311887420542,
+        "XGBoost": 1.3227735381408572,
+        "AdaBoost": 1.0817089545441618,
+        "NGBoost": 1.1544190555996858
+      }
+    },
+    {
+      "sample": 138,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 141.3793,
+        "BTS": 9.3793,
+        "BI": 26.2677,
+        "DPW": 1.6,
+        "Alpha": 52
+      },
+      "observed": 1.7435,
+      "predictions": {
+        "CatBoost": 1.6243572284314451,
+        "LightGBM": 1.6319412180561432,
+        "XGBoost": 1.710758096043652,
+        "AdaBoost": 1.9468184523837129,
+        "NGBoost": 1.7799364562990527
+      }
+    },
+    {
+      "sample": 139,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 142.069,
+        "BTS": 9.4138,
+        "BI": 26.0926,
+        "DPW": 0.4,
+        "Alpha": 49
+      },
+      "observed": 1.8654,
+      "predictions": {
+        "CatBoost": 1.8954008019089175,
+        "LightGBM": 1.9942377166616632,
+        "XGBoost": 1.9704335919697602,
+        "AdaBoost": 1.8927788853957348,
+        "NGBoost": 1.853508601761625
+      }
+    },
+    {
+      "sample": 140,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 142.2759,
+        "BTS": 9.4138,
+        "BI": 26.0926,
+        "DPW": 0.05,
+        "Alpha": 50
+      },
+      "observed": 1.8745,
+      "predictions": {
+        "CatBoost": 2.076722157249344,
+        "LightGBM": 1.9155855331015175,
+        "XGBoost": 1.7326829350098487,
+        "AdaBoost": 1.7477220747788142,
+        "NGBoost": 1.9419044448949574
+      }
+    },
+    {
+      "sample": 141,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 142.2759,
+        "BTS": 9.4138,
+        "BI": 26.0926,
+        "DPW": 0.05,
+        "Alpha": 21
+      },
+      "observed": 1.8745,
+      "predictions": {
+        "CatBoost": 1.9311159536521538,
+        "LightGBM": 1.836610168752826,
+        "XGBoost": 1.9336309452850744,
+        "AdaBoost": 1.7058860916924754,
+        "NGBoost": 1.9055345876881549
+      }
+    },
+    {
+      "sample": 142,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 153.4483,
+        "BTS": 9.1034,
+        "BI": 26.0926,
+        "DPW": 0.8,
+        "Alpha": 89
+      },
+      "observed": 1.9446,
+      "predictions": {
+        "CatBoost": 2.17276945480345,
+        "LightGBM": 2.111001410876895,
+        "XGBoost": 1.980195771593609,
+        "AdaBoost": 1.8713523001900543,
+        "NGBoost": 2.0544753711016055
+      }
+    },
+    {
+      "sample": 143,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 153.4483,
+        "BTS": 9.1034,
+        "BI": 26.0926,
+        "DPW": 2,
+        "Alpha": 28
+      },
+      "observed": 1.9446,
+      "predictions": {
+        "CatBoost": 1.9590479031764603,
+        "LightGBM": 1.7816927448934645,
+        "XGBoost": 2.011594573126895,
+        "AdaBoost": 1.791905738182037,
+        "NGBoost": 1.8348018882491322
+      }
+    },
+    {
+      "sample": 144,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 154.1379,
+        "BTS": 8.8966,
+        "BI": 24.8668,
+        "DPW": 0.4,
+        "Alpha": 48
+      },
+      "observed": 1.9324,
+      "predictions": {
+        "CatBoost": 1.711536690471131,
+        "LightGBM": 1.9085257683401464,
+        "XGBoost": 2.0729933567688703,
+        "AdaBoost": 2.1152460772322774,
+        "NGBoost": 2.0057081483229737
+      }
+    },
+    {
+      "sample": 145,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 155.8621,
+        "BTS": 9.0345,
+        "BI": 25.0419,
+        "DPW": 1.6,
+        "Alpha": 45
+      },
+      "observed": 1.7953,
+      "predictions": {
+        "CatBoost": 1.9979252332955664,
+        "LightGBM": 1.6281515529646196,
+        "XGBoost": 1.9341726200004816,
+        "AdaBoost": 2.022387952723057,
+        "NGBoost": 1.8281751202065109
+      }
+    },
+    {
+      "sample": 146,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 168.9655,
+        "BTS": 8.6552,
+        "BI": 25.7424,
+        "DPW": 1.6,
+        "Alpha": 20
+      },
+      "observed": 1.8136,
+      "predictions": {
+        "CatBoost": 1.701835081021481,
+        "LightGBM": 1.9819338594643108,
+        "XGBoost": 1.7648637866927837,
+        "AdaBoost": 1.7594566468102908,
+        "NGBoost": 1.936824499955495
+      }
+    },
+    {
+      "sample": 147,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 170.3448,
+        "BTS": 8.069,
+        "BI": 27.1433,
+        "DPW": 2,
+        "Alpha": 26
+      },
+      "observed": 1.7709,
+      "predictions": {
+        "CatBoost": 2.028678823746248,
+        "LightGBM": 1.6559342449374796,
+        "XGBoost": 1.8502395450482718,
+        "AdaBoost": 1.5964706313804198,
+        "NGBoost": 1.9032609815825776
+      }
+    },
+    {
+      "sample": 148,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 168.2069,
+        "BTS": 7.931,
+        "BI": 27.3184,
+        "DPW": 2,
+        "Alpha": 11
+      },
+      "observed": 1.399,
+      "predictions": {
+        "CatBoost": 1.4508682406490676,
+        "LightGBM": 1.5621788886357273,
+        "XGBoost": 1.3373195958413155,
+        "AdaBoost": 1.63114671347065,
+        "NGBoost": 1.395015814726214
+      }
+    },
+    {
+      "sample": 149,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 153.3793,
+        "BTS": 7.5862,
+        "BI": 28.7194,
+        "DPW": 0.8,
+        "Alpha": 21
+      },
+      "observed": 1.5118,
+      "predictions": {
+        "CatBoost": 1.7043673415566283,
+        "LightGBM": 1.3409520211532449,
+        "XGBoost": 1.6215709102893647,
+        "AdaBoost": 1.7094448855310216,
+        "NGBoost": 1.5892357915920345
+      }
+    },
+    {
+      "sample": 150,
+      "phase": "Test",
+      "inputs": {
+        "UCS": 154.2069,
+        "BTS": 7,
+        "BI": 30.1203,
+        "DPW": 1.6,
+        "Alpha": 61
+      },
+      "observed": 2.03,
+      "predictions": {
+        "CatBoost": 2.282247066023895,
+        "LightGBM": 2.2149087966825376,
+        "XGBoost": 2.0215536056168766,
+        "AdaBoost": 1.8151862530495733,
+        "NGBoost": 1.9453796196862951
+      }
+    },
+    {
+      "sample": 151,
+      "phase": "Train",
+      "inputs": {
+        "UCS": 152.7586,
+        "BTS": 6.7241,
+        "BI": 30.1203,
+        "DPW": 1.6,
+        "Alpha": 60
+      },
+      "observed": 1.5972,
+      "predictions": {
+        "CatBoost": 1.7607555039694598,
+        "LightGBM": 1.5188726297040598,
+        "XGBoost": 1.7159508682672096,
+        "AdaBoost": 1.460540607047385,
+        "NGBoost": 1.642052818221358
+      }
+    }
+  ],
+  "metrics": {
+    "Train": {
+      "CatBoost": {
+        "MAE": 0.1257055762927639,
+        "NSE": 0.8348940744266983,
+        "RMSE": 0.1465945382153638,
+        "VAF": 83.766662496843,
+        "r2": 0.8604933713867726
+      },
+      "LightGBM": {
+        "MAE": 0.10157962037125692,
+        "NSE": 0.8917832630618334,
+        "RMSE": 0.11868167770028484,
+        "VAF": 89.24582011746317,
+        "r2": 0.9073694736773215
+      },
+      "XGBoost": {
+        "MAE": 0.08714208639039497,
+        "NSE": 0.9261883835501059,
+        "RMSE": 0.09801641588569801,
+        "VAF": 92.8024276336756,
+        "r2": 0.9319703400605338
+      },
+      "AdaBoost": {
+        "MAE": 0.13202409027755369,
+        "NSE": 0.8211949901500417,
+        "RMSE": 0.15255494903013345,
+        "VAF": 82.1342484438539,
+        "r2": 0.8411450849986164
+      },
+      "NGBoost": {
+        "MAE": 0.06147772110507731,
+        "NSE": 0.9614051990392755,
+        "RMSE": 0.07087627139683113,
+        "VAF": 96.29094910829855,
+        "r2": 0.9660345131150213
+      }
+    },
+    "Test": {
+      "CatBoost": {
+        "MAE": 0.12595171987784656,
+        "NSE": 0.821319585170395,
+        "RMSE": 0.1469331783182852,
+        "VAF": 82.38738481826041,
+        "r2": 0.8319164059211606
+      },
+      "LightGBM": {
+        "MAE": 0.10451789469817054,
+        "NSE": 0.8765998898194949,
+        "RMSE": 0.12210660898359284,
+        "VAF": 87.7096118841178,
+        "r2": 0.8771299587518826
+      },
+      "XGBoost": {
+        "MAE": 0.0990869047203526,
+        "NSE": 0.896773218510824,
+        "RMSE": 0.11168056187051566,
+        "VAF": 90.24292422600848,
+        "r2": 0.9043504254522613
+      },
+      "AdaBoost": {
+        "MAE": 0.1556671488428339,
+        "NSE": 0.7384189820988943,
+        "RMSE": 0.1777806581430077,
+        "VAF": 74.10427864059241,
+        "r2": 0.808445446136787
+      },
+      "NGBoost": {
+        "MAE": 0.06520156578823696,
+        "NSE": 0.9525572421985089,
+        "RMSE": 0.07571228615088771,
+        "VAF": 95.29984724959324,
+        "r2": 0.9532437721968704
+      }
+    }
+  },
+  "source_sha256": {
+    "Result only.xlsx": "48c70f62cbf81a894ed0ac0ffd8bb997faedf0bc7eeb4a586d5d4679e61265ac",
+    "TBM data.xlsx": "5b94e6b9e19ee35a5a5465a0a6e1392235d56c303ea71728f282af9a5c3daf37"
+  }
+}
